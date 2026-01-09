@@ -1,0 +1,62 @@
+# Python environments
+venv/
+env/
+ENV/
+.venv/
+.env
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# VS Code
+.history/
+.vscode/
+*.code-workspace
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Model files (large binary files)
+# models/*.keras
+# models/*.h5
+# models/*.pkl
+# models/*.joblib
+
+# Data files (can be large)
+# db/*.csv
+# db/*.zip
+*.csv.gz
+
+# Generated web dashboard files (can be regenerated)
+web_dashboard/*.html
+web_dashboard/*.json
+
+# Logs and temporary files
+*.log
+*.tmp
+.cache/
